@@ -65,6 +65,19 @@ cp -r /tmp/study-skills/skills/* ~/.claude/skills/
 
 They work together: **notes → reels → quiz → missed**, with **plan** deciding what to do each day.
 
+## Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| `/unspool` does nothing or runs something else | Another command already uses that name: type `/unspool:unspool` (it always works). |
+| A skill doesn't start when you ask in words | Name it: "use /unspool quiz on this", or type the command. Check it's installed with `/plugin list`. |
+| `/plugin install` says the marketplace can't be added | Update Claude Code (`claude update`), or use the two-line form: `/plugin marketplace add unspoolcc/study-skills`, then `/plugin install unspool@unspool-study-skills`. |
+| claude.ai rejects the ZIP | Turn on **Code execution and file creation** (Settings → Capabilities), upload `dist/unspool.zip` as it is (don't unzip and re-zip it). |
+| Getting a newer version | `/plugin marketplace update unspool-study-skills`, then `/plugin update unspool`, then restart Claude Code. On claude.ai, upload the new ZIP. |
+| Reels feel too long or too short | Ask: "make them about 30 seconds" or "fewer beats". The reels skill aims for about 45 seconds each. |
+
+Still stuck? [Open an issue](../../issues/new/choose).
+
 ## What's in this repo
 
 ```
@@ -77,6 +90,8 @@ study-skills/
 ├── tests/                            # trigger and end-to-end tests, and their results (RESULTS.md)
 ├── scripts/validate.py, build-zips.sh
 ├── assets/demo.gif
+├── .github/                          # CI (validate.yml) and issue templates
+├── CHANGELOG.md, CONTRIBUTING.md
 └── RESEARCH.md                       # sources behind the format and install steps
 ```
 
@@ -85,6 +100,7 @@ study-skills/
 ```
 python3 scripts/validate.py          # check every SKILL.md against the Agent Skills rules
 ./scripts/build-zips.sh              # rebuild dist/*.zip
+python3 scripts/check_marketplace.py # marketplace paths, versions and ZIPs (CI runs this too)
 claude plugin validate .             # Claude Code's own manifest check
 python3 tests/run.py all             # run the skill tests with headless Claude Code (plugin installed first)
 ```
@@ -100,4 +116,4 @@ in Claude, by saying yes when `/unspool real` asks to start your reels with it.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). Changes: [CHANGELOG.md](CHANGELOG.md). Contributing: [CONTRIBUTING.md](CONTRIBUTING.md).

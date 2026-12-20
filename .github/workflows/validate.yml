@@ -1,0 +1,33 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Skills follow the Agent Skills rules
+        run: python3 scripts/validate.py
+      - name: Marketplace paths, versions and ZIPs
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python3 scripts/check_marketplace.py --base "origin/${{ github.base_ref }}"
+          else
+            python3 scripts/check_marketplace.py
+          fi
+      - name: Helper scripts run
+        run: |
+          python3 skills/cram-plan/scripts/plan.py --today 2026-12-19 --exam 2027-01-08 --units 9 > /dev/null
+          python3 skills/reels/scripts/timing.py skills/reels/references/style.md

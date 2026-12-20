@@ -14,8 +14,13 @@
       "source": "./",
       "description": "Type /unspool on any reading: reel scripts, quick checks, a cram plan, flashcards, plain-words explanations, one-page notes, missed-question review, and a link to make real reels. No API keys.",
       "version": "1.1.0",
+      "author": {
+        "name": "Unspool",
+        "url": "https://www.unspool.cc"
+      },
       "license": "MIT",
       "homepage": "https://www.unspool.cc/?utm_source=claude-skill",
+      "repository": "https://github.com/unspoolcc/study-skills",
       "keywords": [
         "study",
         "flashcards",

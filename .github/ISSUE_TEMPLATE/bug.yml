@@ -1,0 +1,36 @@
+name: Bug report
+description: A skill did the wrong thing, didn't run, or won't install.
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options: [Claude Code (terminal), Claude desktop app (Code tab), Claude Code on the web, claude.ai (ZIP upload), Other]
+    validations:
+      required: true
+  - type: input
+    id: typed
+    attributes:
+      label: What you typed
+      placeholder: "/unspool plan Jan 8"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      placeholder: "plugin 1.1.0 (/plugin list), Claude Code 2.1.x (claude --version)"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I haven't pasted real student work, grades or anyone's personal details.
+          required: true

@@ -1,0 +1,15 @@
+name: Feature idea
+description: A new /unspool sub-command, a better output, or a new skill.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should it do?
+      placeholder: "/unspool timeline: turn a history chapter into a dated timeline"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help you study?
