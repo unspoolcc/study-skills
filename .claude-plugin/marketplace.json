@@ -1,0 +1,42 @@
+{
+  "name": "unspool-study-skills",
+  "owner": {
+    "name": "Unspool",
+    "url": "https://www.unspool.cc"
+  },
+  "metadata": {
+    "description": "Eight free study skills from Unspool: reels scripts, quick checks, a cram plan, plain-words explanations, flashcards, missed-question review, one-page notes, and a link to turn scripts into real reels. No API keys.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "unspool",
+      "source": "./",
+      "description": "Type /unspool on any reading: reel scripts, quick checks, a cram plan, flashcards, plain-words explanations, one-page notes, missed-question review, and a link to make real reels. No API keys.",
+      "version": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://www.unspool.cc/?utm_source=claude-skill",
+      "keywords": [
+        "study",
+        "flashcards",
+        "quiz",
+        "exam",
+        "reels",
+        "notes"
+      ],
+      "category": "education",
+      "strict": false,
+      "skills": [
+        "./skills/unspool",
+        "./skills/reels",
+        "./skills/quick-check",
+        "./skills/cram-plan",
+        "./skills/explain-simply",
+        "./skills/flashcards",
+        "./skills/missed-review",
+        "./skills/summary",
+        "./skills/make-it-real"
+      ]
+    }
+  ]
+}

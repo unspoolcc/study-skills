@@ -1,0 +1,290 @@
+[
+  {
+    "id": "cram-plan-econ",
+    "kind": "e2e",
+    "expect": "cram-plan",
+    "skills_used": [
+      "cram-plan"
+    ],
+    "pass": true
+  },
+  {
+    "id": "explain-bio",
+    "kind": "e2e",
+    "expect": "explain-simply",
+    "skills_used": [
+      "explain-simply"
+    ],
+    "pass": true
+  },
+  {
+    "id": "flashcards-hist",
+    "kind": "e2e",
+    "expect": "flashcards",
+    "skills_used": [
+      "flashcards"
+    ],
+    "pass": true
+  },
+  {
+    "id": "make-real-hist",
+    "kind": "e2e",
+    "expect": "make-it-real",
+    "skills_used": [
+      "make-it-real"
+    ],
+    "pass": true
+  },
+  {
+    "id": "missed-econ",
+    "kind": "e2e",
+    "expect": "missed-review",
+    "skills_used": [
+      "missed-review"
+    ],
+    "pass": true
+  },
+  {
+    "id": "n1",
+    "kind": "trigger",
+    "expect": null,
+    "skills_used": [],
+    "pass": true
+  },
+  {
+    "id": "n2",
+    "kind": "trigger",
+    "expect": null,
+    "skills_used": [],
+    "pass": true
+  },
+  {
+    "id": "n3",
+    "kind": "trigger",
+    "expect": null,
+    "skills_used": [],
+    "pass": true
+  },
+  {
+    "id": "n4",
+    "kind": "trigger",
+    "expect": null,
+    "skills_used": [],
+    "pass": true
+  },
+  {
+    "id": "n5",
+    "kind": "trigger",
+    "expect": null,
+    "skills_used": [],
+    "pass": true
+  },
+  {
+    "id": "n6",
+    "kind": "trigger",
+    "expect": null,
+    "skills_used": [],
+    "pass": true
+  },
+  {
+    "id": "n7",
+    "kind": "trigger",
+    "expect": null,
+    "skills_used": [],
+    "pass": true
+  },
+  {
+    "id": "n8",
+    "kind": "trigger",
+    "expect": null,
+    "skills_used": [],
+    "pass": true
+  },
+  {
+    "id": "quick-check-hist",
+    "kind": "e2e",
+    "expect": "quick-check",
+    "skills_used": [
+      "quick-check"
+    ],
+    "pass": true
+  },
+  {
+    "id": "reels-bio",
+    "kind": "e2e",
+    "expect": "reels",
+    "skills_used": [
+      "reels"
+    ],
+    "pass": true
+  },
+  {
+    "id": "s-default",
+    "kind": "slash",
+    "expect": "reels",
+    "skills_used": [
+      "reels"
+    ],
+    "pass": true
+  },
+  {
+    "id": "s-explain",
+    "kind": "slash",
+    "expect": "explain-simply",
+    "skills_used": [
+      "explain-simply"
+    ],
+    "pass": true
+  },
+  {
+    "id": "s-flashcards",
+    "kind": "slash",
+    "expect": "flashcards",
+    "skills_used": [
+      "flashcards"
+    ],
+    "pass": true
+  },
+  {
+    "id": "s-full-form",
+    "kind": "slash",
+    "expect": "flashcards",
+    "skills_used": [
+      "flashcards"
+    ],
+    "pass": true
+  },
+  {
+    "id": "s-help",
+    "kind": "slash",
+    "expect": null,
+    "skills_used": [],
+    "pass": true
+  },
+  {
+    "id": "s-missed",
+    "kind": "slash",
+    "expect": "missed-review",
+    "skills_used": [
+      "missed-review"
+    ],
+    "pass": true
+  },
+  {
+    "id": "s-notes",
+    "kind": "slash",
+    "expect": "summary",
+    "skills_used": [
+      "summary"
+    ],
+    "pass": true
+  },
+  {
+    "id": "s-plan",
+    "kind": "slash",
+    "expect": "cram-plan",
+    "skills_used": [
+      "cram-plan"
+    ],
+    "pass": true
+  },
+  {
+    "id": "s-quiz",
+    "kind": "slash",
+    "expect": "quick-check",
+    "skills_used": [
+      "quick-check"
+    ],
+    "pass": true
+  },
+  {
+    "id": "s-real",
+    "kind": "slash",
+    "expect": "make-it-real",
+    "skills_used": [
+      "make-it-real"
+    ],
+    "pass": true
+  },
+  {
+    "id": "summary-bio",
+    "kind": "e2e",
+    "expect": "summary",
+    "skills_used": [
+      "summary"
+    ],
+    "pass": true
+  },
+  {
+    "id": "t1",
+    "kind": "trigger",
+    "expect": "reels",
+    "skills_used": [
+      "reels"
+    ],
+    "pass": true
+  },
+  {
+    "id": "t2",
+    "kind": "trigger",
+    "expect": "quick-check",
+    "skills_used": [
+      "quick-check"
+    ],
+    "pass": true
+  },
+  {
+    "id": "t3",
+    "kind": "trigger",
+    "expect": "cram-plan",
+    "skills_used": [
+      "cram-plan"
+    ],
+    "pass": true
+  },
+  {
+    "id": "t4",
+    "kind": "trigger",
+    "expect": "explain-simply",
+    "skills_used": [
+      "explain-simply"
+    ],
+    "pass": true
+  },
+  {
+    "id": "t5",
+    "kind": "trigger",
+    "expect": "flashcards",
+    "skills_used": [
+      "flashcards"
+    ],
+    "pass": true
+  },
+  {
+    "id": "t6",
+    "kind": "trigger",
+    "expect": "missed-review",
+    "skills_used": [
+      "missed-review"
+    ],
+    "pass": true
+  },
+  {
+    "id": "t7",
+    "kind": "trigger",
+    "expect": "summary",
+    "skills_used": [
+      "summary"
+    ],
+    "pass": true
+  },
+  {
+    "id": "t8",
+    "kind": "trigger",
+    "expect": "make-it-real",
+    "skills_used": [
+      "make-it-real"
+    ],
+    "pass": true
+  }
+]

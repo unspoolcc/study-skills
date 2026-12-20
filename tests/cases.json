@@ -1,0 +1,182 @@
+{
+  "e2e": [
+    {
+      "id": "reels-bio",
+      "expect": "reels",
+      "prompt": "Turn ./fixtures/bio-photosynthesis.md into short study reel scripts I can film. Save them to out/reels-bio.md and check their timing."
+    },
+    {
+      "id": "quick-check-hist",
+      "expect": "quick-check",
+      "prompt": "Make me practice questions, one per section, for ./fixtures/history-printing-press.md. Show answers and why."
+    },
+    {
+      "id": "cram-plan-econ",
+      "expect": "cram-plan",
+      "prompt": "Today is 2026-12-19. My econ exam is on 2027-01-04. Plan what I should study each day from ./fixtures/econ-supply-demand.md."
+    },
+    {
+      "id": "explain-bio",
+      "expect": "explain-simply",
+      "prompt": "I don't get the hardest part of ./fixtures/bio-photosynthesis.md at all. Explain it like I'm 12."
+    },
+    {
+      "id": "flashcards-hist",
+      "expect": "flashcards",
+      "prompt": "Make an Anki deck of the key terms and dates in ./fixtures/history-printing-press.md."
+    },
+    {
+      "id": "missed-econ",
+      "expect": "missed-review",
+      "prompt": "I took a quiz on ./fixtures/econ-supply-demand.md and got two wrong: I said a price ceiling above equilibrium causes a shortage, and I said a rise in coffee prices lowers demand for tea. Go over just what I got wrong."
+    },
+    {
+      "id": "summary-bio",
+      "expect": "summary",
+      "prompt": "Summarise ./fixtures/bio-photosynthesis.md into one page of revision notes."
+    },
+    {
+      "id": "make-real-hist",
+      "expect": "make-it-real",
+      "prompt": "I have reel scripts for ./fixtures/history-printing-press.md. How do I turn them into actual videos I can watch?"
+    }
+  ],
+  "should_trigger": [
+    {
+      "id": "t1",
+      "expect": "reels",
+      "prompt": "can you make my lecture notes into tiktoks to study from? here they are: Mitosis has four phases: prophase, metaphase, anaphase, telophase."
+    },
+    {
+      "id": "t2",
+      "expect": "quick-check",
+      "prompt": "quiz me on this: The French Revolution began in 1789. The Estates-General was called by Louis XVI. The Bastille fell on 14 July."
+    },
+    {
+      "id": "t3",
+      "expect": "cram-plan",
+      "prompt": "my chem final is in 10 days and i have 6 chapters. make me a daily revision timetable"
+    },
+    {
+      "id": "t4",
+      "expect": "explain-simply",
+      "prompt": "explain this in plain english, i don't get it: Opportunity cost is the value of the next best alternative forgone when a choice is made."
+    },
+    {
+      "id": "t5",
+      "expect": "flashcards",
+      "prompt": "make flashcards from this: Osmosis is the movement of water across a semi-permeable membrane. Diffusion is the movement of particles from high to low concentration."
+    },
+    {
+      "id": "t6",
+      "expect": "missed-review",
+      "prompt": "I got questions 2 and 5 wrong on my photosynthesis quiz (where the Calvin cycle happens, and where oxygen comes from). go over just those"
+    },
+    {
+      "id": "t7",
+      "expect": "summary",
+      "prompt": "condense these notes into a one-page study guide: The heart has four chambers. The right side pumps blood to the lungs. The left side pumps blood to the body. Valves stop backflow."
+    },
+    {
+      "id": "t8",
+      "expect": "make-it-real",
+      "prompt": "how do I turn these reel scripts into real videos with voiceover?"
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "id": "n1",
+      "prompt": "What's the capital of Australia?"
+    },
+    {
+      "id": "n2",
+      "prompt": "Write a python function that reverses a string."
+    },
+    {
+      "id": "n3",
+      "prompt": "Summarise this email in one line: Hi team, the Friday meeting moves to 3pm. Bring the Q3 numbers."
+    },
+    {
+      "id": "n4",
+      "prompt": "Give me a recipe for banana bread."
+    },
+    {
+      "id": "n5",
+      "prompt": "Write an Instagram caption for my beach holiday photo."
+    },
+    {
+      "id": "n6",
+      "prompt": "Explain what a git rebase does."
+    },
+    {
+      "id": "n7",
+      "prompt": "What time zone is Tokyo in?"
+    },
+    {
+      "id": "n8",
+      "prompt": "Translate 'good morning' into Spanish."
+    }
+  ],
+  "slash": [
+    {
+      "id": "s-default",
+      "expect": "reels",
+      "marker": "HOOK",
+      "prompt": "/unspool fixtures/bio-photosynthesis.md"
+    },
+    {
+      "id": "s-quiz",
+      "expect": "quick-check",
+      "marker": "Answer|Why",
+      "prompt": "/unspool quiz fixtures/history-printing-press.md"
+    },
+    {
+      "id": "s-plan",
+      "expect": "cram-plan",
+      "marker": "EXAM|Exam",
+      "prompt": "/unspool plan 2027-01-04 fixtures/econ-supply-demand.md"
+    },
+    {
+      "id": "s-flashcards",
+      "expect": "flashcards",
+      "marker": "Front",
+      "prompt": "/unspool flashcards fixtures/history-printing-press.md"
+    },
+    {
+      "id": "s-explain",
+      "expect": "explain-simply",
+      "marker": "(?i)remember",
+      "prompt": "/unspool explain fixtures/bio-photosynthesis.md"
+    },
+    {
+      "id": "s-notes",
+      "expect": "summary",
+      "marker": "\\(p\\.",
+      "prompt": "/unspool notes fixtures/bio-photosynthesis.md"
+    },
+    {
+      "id": "s-missed",
+      "expect": "missed-review",
+      "marker": "(?i)price ceiling",
+      "prompt": "/unspool missed I got two wrong on fixtures/econ-supply-demand.md: I said a price ceiling above equilibrium causes a shortage, and that a rise in coffee prices lowers demand for tea."
+    },
+    {
+      "id": "s-real",
+      "expect": "make-it-real",
+      "marker": "utm_source=claude-skill",
+      "prompt": "/unspool real"
+    },
+    {
+      "id": "s-help",
+      "expect": null,
+      "marker": "/unspool plan",
+      "prompt": "/unspool help"
+    },
+    {
+      "id": "s-full-form",
+      "expect": "flashcards",
+      "marker": "Front",
+      "prompt": "/unspool:unspool flashcards fixtures/econ-supply-demand.md"
+    }
+  ]
+}
