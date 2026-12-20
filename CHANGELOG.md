@@ -3,6 +3,11 @@
 The plugin's version is in `.claude-plugin/marketplace.json` (plugin `version` and `metadata.version`, kept equal).
 Every change to `skills/` bumps it (CI checks this) and gets an entry here. Versions follow semver.
 
+## 1.1.1 (2026-12-20)
+
+- `make-it-real`: follows Unspool's connector as built (`send_to_unspool` saves the reading; the reels are made when the
+  person opens the link on unspool.cc). Still only when the connector is already connected; never mentions it otherwise.
+
 ## 1.1.0 (2026-12-20)
 
 - **`/unspool` command:** a router skill. `/unspool <file or text>` writes reel scripts; `quiz`, `plan <exam date>`,

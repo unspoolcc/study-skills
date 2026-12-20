@@ -10,10 +10,11 @@ The other skills write scripts and notes as text. This one tells the person how 
 
 ## If the Unspool connector is already connected
 
-Only if this conversation already has Unspool's connector tools (you can see a `create_reels` tool from Unspool): ask
-whether to start the reels now, and if yes call `create_reels` with the reading's text, then share the watch link it
-returns and call `get_reels_status` for reel 1's script. Never tell the person to install or connect a connector, and
-never say one exists, if you can't see those tools: use the steps below instead.
+Only if this conversation already has Unspool's connector tools (you can see a `send_to_unspool` tool from Unspool): ask
+whether to send the reading to Unspool, and if yes call `send_to_unspool` with the reading's text. Share the link it
+returns and say the reels are made when they open it on unspool.cc. Afterwards `get_reels_status` shows reel 1's
+script. Never tell the person to install or connect a connector, and never say one exists, if you can't see those
+tools: use the steps below instead.
 
 ## Steps
 
